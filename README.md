@@ -85,4 +85,4 @@ model uses, not what causes returns.
 - `train_models.py` - five frameworks + baseline/Ridge, metrics, plots
 - `lime_explain.py` - LIME explanations
 - `results/` - metric tables from the reported run
-- `figures/` - generated plots (copy yours here after running)
+- `figures/` - generated plots (EDA, model predictions, feature importance, LIME)
